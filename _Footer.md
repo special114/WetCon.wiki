@@ -8,7 +8,7 @@
 
 [YouTube 1.25h](https://www.youtube.com/watch?v=g2b-NbR48Jo) - od autora poprzedniego tutoriala tym razem jednak wgłebiający się w użycie Springa ze wzorcem Model-View-Controller
 
-dla bardziej ambitnych:
+### dla bardziej ambitnych:
 "_Spring w akcji_" Craig Walls - Najbardziej popularna książka o tematyce Springa. Jej zakres jednak za bardzo wykracza za potrzebne mechanizmy w naszym projekcie.
 
 "_Wprowadzenie do Spring Framework_" Felipe Gutierrez - Kolejna dość popularna książka. Efektem jej ukończenia jest gotowy projekt w podobnych technologiach używanych przez nas.
