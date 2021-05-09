@@ -1,4 +1,3 @@
-# Tutoriale
 ## Spring:
 [spring.io](https://spring.io/guides#tutorials) - oficialny i ogromny zestaw samouczków różnych długości i poziomu zaawansowania. Wysoko zalecane korzystanie.
 
