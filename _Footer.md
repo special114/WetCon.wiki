@@ -1,1 +1,1 @@
-All rights reserved by Bimbrownicy®
+_All rights reserved by Bimbrownicy®_
