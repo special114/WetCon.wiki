@@ -5,4 +5,5 @@
 > ./mvmw spring-boot:run
 3. w folderze WetConClient:
 > mpm install
+
 > npx ng serve
